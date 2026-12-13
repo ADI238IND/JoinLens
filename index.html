@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JoinLens | SQL practice studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#192f30;font:16px/1.5 Arial,sans-serif}
+header,main{max-width:1140px;margin:auto;padding:0 26px}header,.row,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:82px;border-bottom:1px solid #ccd6cd}.brand{font:bold 25px Arial;letter-spacing:-1px}
+.logo{width:44px;height:28px;background:radial-gradient(circle at 14px,#00695f 13px,transparent 14px),radial-gradient(circle at 30px,#f3a24c 13px,transparent 14px)}
+small,p{color:#516765}small{font-size:14px}p{margin:8px 0 15px}h1,h2,h3{margin:0;line-height:1.16;letter-spacing:-.04em}h1{font-size:clamp(32px,4vw,49px);margin:10px 0 5px}h2{font-size:24px}h3{font-size:19px}
+main{padding-top:32px;padding-bottom:48px}.tag{font:bold 12px monospace;letter-spacing:1.3px;text-transform:uppercase;color:#087266}
+.grid{display:grid;grid-template-columns:1.8fr 1fr;gap:22px;margin-top:24px;align-items:start}
+article,aside{background:white;border:1px solid #dbe2dc;border-radius:20px;padding:24px;min-width:0}
+pre{background:#143638;color:white;margin:0 0 20px;padding:21px;border-radius:13px;white-space:pre-wrap;font:16px/1.65 monospace}pre b{color:#9de6c8}pre em{color:#ffca82;font-style:normal}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}table{width:100%;border-collapse:collapse;text-align:left;margin:8px 0 16px;font:15px monospace}td,th{padding:8px 10px;border-bottom:1px solid #e8ece7}th{background:#edf5f1;color:#35665d}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #cbd9d1;background:white;border-radius:10px;padding:9px 13px;font-weight:bold}button:hover,button:focus-visible{background:#def3ea;border-color:#00796c}
+.primary{background:#00695f;color:white;padding:13px 18px;border:none;width:100%;margin-top:16px}.primary:hover,.primary:focus-visible{background:#164640}
+.numbers{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:13px}
+aside{background:#e4f1e9;border:none}aside h2{margin:12px 0}.bar{height:6px;background:#cedfd4;border-radius:4px;margin:6px 0 13px}.bar div{background:#087769;height:100%;border-radius:4px}
+.note{background:#fff2d9;border-radius:12px;padding:16px;margin:15px 0}.note p{margin-bottom:0}
+.muted{color:#925316}hr{border:0;border-top:1px solid #c7d8ce;margin:18px 0}
+details{margin-top:15px}summary{cursor:pointer;font-weight:bold}select{padding:5px}footer{margin-top:18px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}header small{display:none}main,header{padding-left:14px;padding-right:14px}article,aside{padding:15px}pre{font-size:13px}td,th{padding:7px 5px}.pair{gap:8px}.row{flex-wrap:wrap}}
+@media print{button{display:none}}
+</style>
+<header><div class="brand"><span class="logo"></span>JoinLens</div><small>SQL practice studio &nbsp; / &nbsp; Runs offline</small><button onclick="reset()">New session</button></header>
+<main id="app" aria-live="polite"></main>
+<script src="engine.js"></script><script src="studio.js"></script></html>
